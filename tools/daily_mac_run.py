@@ -387,6 +387,34 @@ def commit_recovery(repo: pathlib.Path, paths: list[str], message: str) -> str:
     return git(repo, "rev-parse", "HEAD", capture=True)
 
 
+CODE_ROOTS = ("tools/", "tests/", "config/")
+
+
+def park_failed_outputs(repo: pathlib.Path, day: dt.date, stage: str) -> str | None:
+    """Move what a failed day wrote out of the pin's working tree into a stash, so the next day can run.
+
+    Before 2026-12-17 a failed day left its outputs in the pin, guard() refused every later day as dirty, and
+    the job stopped until someone cleaned up by hand: 2026-10 (E01) and again from 2026-11-08 (water.tests,
+    after the Sunday history refresh) to 2026-12-17. The stash keeps every byte, untracked captures included,
+    for the recovery procedure (`git stash show --include-untracked`, then commit_recovery()); nothing is
+    deleted and nothing lands. A change to code (tools/, tests/, config/ or a top-level file) is not a run's
+    output: it is left in place and guard() still refuses it."""
+    names = [line[3:] for line in subprocess.run(
+        ["git", "-C", str(repo), "status", "--porcelain", "--untracked-files=all"],
+        check=True, capture_output=True, text=True).stdout.splitlines()]
+    if not names:
+        return None
+    code = [n for n in names if n.startswith(CODE_ROOTS) or "/" not in n]
+    if code:
+        print("PARK_REFUSED", repo.name, "code changes in the pin:", "; ".join(code[:5]), flush=True)
+        return None
+    message = "failed run " + day.strftime("%Y%m%d") + " stage=" + stage
+    git(repo, "stash", "push", "--quiet", "--include-untracked", "-m", message)
+    ref = git(repo, "rev-parse", "--short", "stash@{0}", capture=True)
+    print("PARKED", repo.name, str(len(names)) + " changed paths in stash " + ref, "(" + message + ")", flush=True)
+    return ref
+
+
 def commit_and_land(repo: pathlib.Path, day: dt.date, code: str) -> None:
     stamp = day.strftime("%Y%m%d")
     git(repo, "add", "-A")
@@ -451,6 +479,11 @@ def execute(day: dt.date) -> int:
     except (OSError, subprocess.CalledProcessError, RuntimeError, ValueError, KeyError) as exc:
         print("ERROR", stage, str(exc), file=sys.stderr, flush=True)
         if claim is not None:
+            failed_repo = SWIM if stage.startswith("swim.") else WATER
+            try:
+                park_failed_outputs(failed_repo, day, stage)
+            except (OSError, subprocess.CalledProcessError) as park_error:
+                print("ERROR park", str(park_error), file=sys.stderr, flush=True)
             try:
                 progress(claim, "failed", stage)
             except OSError as state_error:
