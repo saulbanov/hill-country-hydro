@@ -94,6 +94,14 @@ def conditions():
             rec[var] = {'count': len(arr), 'latest': ({'data_time': arr[-1].get('data_time'), 'value': arr[-1].get('data_value'), 'units': arr[-1].get('units'), 'quality': arr[-1].get('data_quality')} if arr else None)}
         sp = parse_var(h, 'springsHistoricalDailyMeanCFS') or []; rec['springflow_history_rows'] = len(sp)
     if n['status'] == 200: rec['current_reduction_pct'] = parse_reductions(q.read_text(encoding='utf-8', errors='replace'))
+    if not rec.get('summary') and CONDITIONS.exists():
+        prev = json.loads(CONDITIONS.read_text())
+        if prev.get('summary'):
+            st = prev.get('stale') or {}
+            prev['stale'] = {'since': st.get('since') or prev.get('retrieved_at'), 'last_attempt': m['retrieved_at'],
+                             'last_status': m['status'], 'reason': 'conditions page carried no summary table'}
+            CONDITIONS.write_text(json.dumps(prev, indent=2) + '\n')
+            print('conditions: CARRIED FORWARD from', prev['stale']['since'], '(page HTTP', m['status'], 'had no summary)'); return
     CONDITIONS.write_text(json.dumps(rec, indent=2) + '\n'); print('conditions:', rec.get('summary'), rec.get('current_reduction_pct'))
 
 def parse_sites(html, var):
@@ -115,7 +123,31 @@ def list_pages(pause=3.0, skip_pages=False):
         p, m = fetch(BASE + path, RAW / 'pages', group, '.html')
         sites[group] = parse_sites(p.read_text(encoding='utf-8', errors='replace'), var) if m['status'] == 200 else []
         print(f"{group}: HTTP {m['status']}, {len(sites[group])} sites listed"); time.sleep(pause)
+    return carry_forward_sites(sites)
+
+CARRIED = {}
+
+def carry_forward_sites(sites):
+    """A list page that comes back empty keeps the last good site list, named in carried_forward.
+
+    On 2026-12-17 data.edwardsaquifer.org served `allWellsLocationsJSON = [];` with HTTP 200 for every
+    list page, and the run failed at bundle_empty_eaa_wells. Saul, 2026-12-18: carry the last good EAA
+    data forward, labeled stale, so the rest of the map keeps updating."""
+    prev = json.loads(SITES.read_text()) if SITES.exists() else {}
+    for group, v in sites.items():
+        old = (prev.get('sites') or {}).get(group) or []
+        if not v and old:
+            sites[group] = old
+            was = (prev.get('carried_forward') or {}).get(group) or {}
+            CARRIED[group] = {'since': was.get('since') or prev.get('retrieved_at'), 'last_attempt': now_utc().isoformat(),
+                              'reason': 'list page returned no sites'}
+            print(f"{group}: CARRIED FORWARD {len(old)} sites from {CARRIED[group]['since']} (source returned none)")
     return sites
+
+def write_sites(sites, indent):
+    rec = {'retrieved_at': now_utc().isoformat(), 'source': BASE, 'counts': {g: {'listed': len(v), 'active': sum(1 for s in v if s.get('siteStatus') == 'Active')} for g, v in sites.items()}, 'sites': sites}
+    if CARRIED: rec['carried_forward'] = CARRIED
+    SITES.write_text(json.dumps(rec, indent=indent) + '\n')
 
 DETAIL_PAGES = {'wells': ('/GroundWater/Details/{id}', 'wellAllDailyHighElevationJSON', 'wellSensorStatsJSON'), 'streams': ('/SpringsAndStreams/GaugeHeight/{id}', 'springStreamGaugeHeightJSON', None)}
 
@@ -128,7 +160,7 @@ def version_page(p, group, sid):
 
 def details(pause=3.0, only=None, skip_pages=False, version=False, streams=False, max_failures=8):
     sites = list_pages(pause, skip_pages)
-    if not skip_pages: SITES.write_text(json.dumps({'retrieved_at': now_utc().isoformat(), 'source': BASE, 'counts': {g: {'listed': len(v), 'active': sum(1 for s in v if s.get('siteStatus') == 'Active')} for g, v in sites.items()}, 'sites': sites}, indent=1) + '\n')
+    if not skip_pages: write_sites(sites, 1)
     plan = [('wells', s) for s in sites['wells'] if s.get('siteStatus') == 'Active' or s['siteId'] in ('J17WL', 'J27WL')]
     if streams: plan += [('streams', s) for s in sites['streams'] if s.get('siteStatus') == 'Active']
     if only: plan = [x for x in plan if x[1]['siteId'] in only]
@@ -155,7 +187,7 @@ def newest_details(group):
 def collect(streams=False, pause=3.0, only=None, skip_pages=False):
     sites = list_pages(pause, skip_pages)
     if not skip_pages:
-        SITES.write_text(json.dumps({'retrieved_at': now_utc().isoformat(), 'source': BASE, 'counts': {g: {'listed': len(v), 'active': sum(1 for s in v if s.get('siteStatus') == 'Active')} for g, v in sites.items()}, 'sites': sites}, indent=2) + '\n')
+        write_sites(sites, 2)
     plan = [('wells', s['siteId'], 'DHE') for s in sites['wells'] if s.get('siteStatus') == 'Active'] + [('wells', s['siteId'], 'DTW') for s in sites['wells'] if s.get('siteStatus') == 'Active'] + [('rain', s['siteId'], 'DLRAIN') for s in sites['rain'] if s.get('siteStatus') == 'Active']
     if streams: plan += [('streams', s['siteId'], 'GAGHT') for s in sites['streams'] if s.get('siteStatus') == 'Active']
     if only: plan = [x for x in plan if x[1] in only]
@@ -281,6 +313,10 @@ def assess(at=None):
             a, b = cpm[pool]['implied_reduction_pct'], cpm[pool]['eaa_states_reduction_pct']
             cpm[pool]['agreement'] = None if b is None else ('agrees' if a == b else f'differs: arithmetic says {a}%, the EAA page says {b}% (stage changes need all indicators to recover, and the EAA declares on its own schedule)')
     payload = {'generated_at': at.isoformat(), 'source': BASE, 'critical_period': cpm, 'meaning': 'Edwards Aquifer Authority wells and rain gauges, read verbatim and summarized deterministically; context only.', 'counts': {'wells': len(wells), 'wells_fresh': sum(1 for r in wells.values() if r.get('data_health') == 'fresh'), 'rain_gauges': len(rain), 'rain_fresh': sum(1 for r in rain.values() if r.get('data_health') == 'fresh')}, 'wells': wells, 'rain_gauges': rain}
+    stale = {}
+    if SITES.exists() and json.loads(SITES.read_text()).get('carried_forward'): stale['site_lists'] = json.loads(SITES.read_text())['carried_forward']
+    if (conditions or {}).get('stale'): stale['conditions'] = conditions['stale']
+    if stale: payload['source_stale'] = stale   # the EAA site stopped serving data; these are the last good copies
     (APP / 'eaa.json').write_text(json.dumps(payload, indent=2) + '\n'); print('eaa:', payload['counts'])
     for sid in ('J17WL', 'J27WL'):
         r = wells.get(sid)
