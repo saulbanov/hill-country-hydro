@@ -487,3 +487,16 @@ Pilot checklist (from `docs/REGIONAL_WATER_MAP_HANDOFF.md`):
 ### 2026-10-20 — E01 retained-output recovery
 
 The E01 recovery preserves the pending water outputs and the 89 original HEAD captures before landing an explicitly reviewed path set. Bundle tests now check threshold projection with a fixed fixture and compare each live threshold to its source ledger; the nearest-rank percentile method is unchanged. The scoped recovery commit helper honors hooks and refuses capture deletion, symlinked output paths and unrelated staged work. It does not collect, alter daily claims or promote the swim consumer. Exact preservation, tests and execution receipts live in `~/Documents/job-data/earth-refactor/tasks/E01/proofs/`.
+
+### 2026-12-17 — a failed day no longer stops the job (launchd repair session)
+
+- The 2026-11-08 (Sunday) run failed at `water.tests`: `usgs_history` replaced the 08150000 daily capture, but
+  `app/history/usgs-08150000.json` still cites the 2026-10-01 one, so `test_old_value_matches_the_preserved_capture` failed.
+  The outputs stayed in the pin and every run until 2026-12-17 stopped at `ERROR preflight dirty` (2,075 paths).
+- Repair: the 2,075 paths were saved to `/Volumes/Elements/hill-country-hydro-pin-backup/2026-11-08-failed-run/`
+  (modified files, untracked captures, deleted-file list, README) and the pin restored to its HEAD `b7440e3a5`.
+  The 11-08 outputs were not landed; that is a recovery decision (commit_recovery), not taken here.
+- Fix on branch `claude/park-failed-run`: on a failure after the claim, `execute()` stashes the failed repo's outputs
+  ("failed run YYYYMMDD stage=…"); code changes are left for `guard()` to refuse. Reaches the pins by push, then `--promote`.
+- Open: the Sunday seam itself (BP-0872). Until it is fixed, a Sunday whose history refresh replaces a capture that
+  `app/history/` cites will likely fail again; with the fix above, the following days still run.

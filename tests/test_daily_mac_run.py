@@ -15,6 +15,12 @@ from tools import daily_mac_run as job
 
 
 class DailyMacRunTests(unittest.TestCase):
+    def setUp(self):
+        # execute() parks a failed day's outputs in WATER or SWIM; never touch a real checkout from these tests.
+        park = mock.patch.object(job, "park_failed_outputs", return_value=None)
+        self.park = park.start()
+        self.addCleanup(park.stop)
+
     def test_plan_keeps_water_before_swim_and_sunday_histories(self):
         friday = job.plan(dt.date(2026, 10, 2))
         sunday = job.plan(dt.date(2026, 10, 4))
@@ -351,6 +357,26 @@ class PinGitTests(unittest.TestCase):
             job.guard(self.pin)
         sh(self.pin, "commit", "--quiet", "-am", "hotfix in the pin")
         with self.assertRaisesRegex(RuntimeError, "code_not_on_main"):
+            job.guard(self.pin)
+
+    def test_a_failed_days_outputs_are_parked_and_the_next_day_is_not_refused(self):
+        self.write(self.pin, "data/x.json", '{"half": 1}\n')
+        self.write(self.pin, "data/captures/new.json.gz", "bytes")
+        sh(self.pin, "rm", "--quiet", "data/y.json")
+        ref = job.park_failed_outputs(self.pin, self.day, "water.tests")
+        self.assertTrue(ref)
+        job.guard(self.pin)                                      # clean again
+        self.assertIn("failed run 20261009 stage=water.tests", sh(self.pin, "stash", "list"))
+        sh(self.pin, "stash", "pop", "--quiet")                  # every byte comes back
+        self.assertEqual('{"half": 1}\n', (self.pin / "data/x.json").read_text())
+        self.assertEqual("bytes", (self.pin / "data/captures/new.json.gz").read_text())
+        self.assertFalse((self.pin / "data/y.json").exists())
+
+    def test_parking_leaves_a_code_change_for_guard_to_refuse(self):
+        self.write(self.pin, "data/x.json", '{"half": 1}\n')
+        self.write(self.pin, "tools/run.py", "hotfix\n")
+        self.assertIsNone(job.park_failed_outputs(self.pin, self.day, "water.tests"))
+        with self.assertRaisesRegex(RuntimeError, "dirty"):
             job.guard(self.pin)
 
     def test_guard_refuses_a_detached_checkout(self):
