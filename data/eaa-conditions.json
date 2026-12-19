@@ -1,86 +1,80 @@
 {
-  "retrieved_at": "2026-11-07T13:21:15.328700+00:00",
+  "retrieved_at": "2026-12-19T13:45:59.461178+00:00",
   "conditions_page": {
     "url": "https://data.edwardsaquifer.org/AquiferConditions",
     "status": 200,
-    "sha256": "365fc617f2a858fdda8135769cbebcf0e1d754693e35c776bede28b1e0a6dccd"
+    "sha256": "29e34daafa5765a9c618118aef91fa7f6e51a118c50ac444694953e4488415cd"
   },
   "cpm_page": {
     "url": "https://www.edwardsaquifer.org/groundwater-users/critical-period-drought-management/",
     "status": 200,
-    "sha256": "6722a781e34d5da6e3e146ec3c9007c4eca235304663510d2ea4006356d5402e"
+    "sha256": "398fd48550dfd824a05c7e1a2b7f189a93fbfd1495c8bd3369fbdd9ecb04178e"
   },
   "summary": {
     "San Antonio Pool (J-17)": {
       "today": 641.3,
-      "yesterday": 641.3,
-      "six_month": 638.4,
-      "one_year": 626.5,
-      "ten_day_average": 641.3,
-      "historical_monthly_average": 665.2,
-      "difference_from_historical": -23.9
+      "yesterday": 641.1,
+      "six_month": 643.9,
+      "one_year": 629.0,
+      "ten_day_average": 640.9,
+      "historical_monthly_average": 666.7,
+      "difference_from_historical": -25.4
     },
     "Uvalde Pool (J-27)": {
-      "today": 855.0,
-      "yesterday": 855.1,
-      "six_month": 834.9,
-      "one_year": 839.2,
-      "ten_day_average": 854.9,
-      "historical_monthly_average": 866.3,
-      "difference_from_historical": -11.3
+      "today": 857.7,
+      "yesterday": 857.6,
+      "six_month": 837.8,
+      "one_year": 839.0,
+      "ten_day_average": 857.5,
+      "historical_monthly_average": 866.7,
+      "difference_from_historical": -9.0
     },
     "Comal Springs": {
-      "today": 163.0,
-      "yesterday": 163.0,
-      "six_month": 147.0,
-      "one_year": 62.0,
-      "ten_day_average": 163.0,
-      "historical_monthly_average": 282.0,
-      "difference_from_historical": -119.0
+      "today": 150.0,
+      "yesterday": 147.0,
+      "six_month": 176.0,
+      "one_year": 70.0,
+      "ten_day_average": 149.0,
+      "historical_monthly_average": 291.0,
+      "difference_from_historical": -141.0
     },
     "San Marcos Springs": {
-      "today": 87.0,
-      "yesterday": 87.0,
-      "six_month": 91.0,
-      "one_year": 87.0,
-      "ten_day_average": 88.0,
-      "historical_monthly_average": 166.0,
-      "difference_from_historical": -79.0
+      "today": 84.0,
+      "yesterday": 84.0,
+      "six_month": 96.0,
+      "one_year": 81.0,
+      "ten_day_average": 84.0,
+      "historical_monthly_average": 169.0,
+      "difference_from_historical": -85.0
     }
   },
   "summary_dates": {
-    "today": "Nov 07 2026",
-    "yesterday": "Nov 06 2026",
-    "six_month": "May 07 2026",
-    "one_year": "Nov 07 2025"
+    "today": "Dec 19 2026",
+    "yesterday": "Dec 17 2026",
+    "six_month": "Jun 19 2026",
+    "one_year": "Dec 19 2025"
   },
   "j17WLTodayReadingsJSON": {
-    "count": 30,
+    "count": 31,
     "latest": {
-      "data_time": "2026-11-07T00:00:00",
-      "value": 640.8,
+      "data_time": "2026-12-19T00:00:00",
+      "value": 640.78,
       "units": "ft amsl",
       "quality": "A"
     }
   },
   "j27WLTodayReadingsJSON": {
-    "count": 30,
+    "count": 31,
     "latest": {
-      "data_time": "2026-11-07T00:00:00",
-      "value": 855.03,
+      "data_time": "2026-12-19T00:00:00",
+      "value": 857.68,
       "units": "ft amsl",
       "quality": "A"
     }
   },
-  "springflow_history_rows": 61850,
+  "springflow_history_rows": 61934,
   "current_reduction_pct": {
-    "San Antonio Pool": 30,
+    "San Antonio Pool": 35,
     "Uvalde Pool": 0
-  },
-  "stale": {
-    "since": "2026-11-07T13:21:15.328700+00:00",
-    "last_attempt": "2026-12-18T13:53:53.115140+00:00",
-    "last_status": 200,
-    "reason": "conditions page carried no summary table"
   }
 }
