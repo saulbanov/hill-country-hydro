@@ -13,7 +13,7 @@
     "Daily means lag by a day; the gauge column fills in after the next weekly history refresh or a current-window collection.",
     "A wet hourly description (rain, showers, thunder) is counted separately from measured inches."
   ],
-  "generated_at": "2026-12-21T18:47:19.224390+00:00",
+  "generated_at": "2026-12-23T10:51:22.909791+00:00",
   "days": [
     {
       "date": "2026-09-20",
@@ -1756,10 +1756,27 @@
           "Chance Showers And Thunderstorms"
         ]
       },
-      "observed": "no station observations captured for this day",
-      "station_days": [],
+      "observed": "wet hourly description(s) only, no measured amount, at KAUS (3 of 100 reports)",
+      "station_days": [
+        {
+          "date": "2026-12-22",
+          "station": "KATT",
+          "hours_reported": 27,
+          "hours_with_precip_value": 0,
+          "precip_in": 0.0,
+          "wet_descriptions": 0
+        },
+        {
+          "date": "2026-12-22",
+          "station": "KAUS",
+          "hours_reported": 100,
+          "hours_with_precip_value": 2,
+          "precip_in": 0.0,
+          "wet_descriptions": 3
+        }
+      ],
       "gauges": {},
-      "verdict": "no storm evidence in captured sources"
+      "verdict": "wet descriptions only; no measured rain and no gauge event"
     },
     {
       "date": "2026-12-23",
@@ -1771,10 +1788,27 @@
           "Mostly Clear"
         ]
       },
-      "observed": "no station observations captured for this day",
-      "station_days": [],
+      "observed": "measured rain at KAUS (0.051 in over 3 h with values; 5 wet hourly descriptions)",
+      "station_days": [
+        {
+          "date": "2026-12-23",
+          "station": "KATT",
+          "hours_reported": 6,
+          "hours_with_precip_value": 2,
+          "precip_in": 0.0,
+          "wet_descriptions": 0
+        },
+        {
+          "date": "2026-12-23",
+          "station": "KAUS",
+          "hours_reported": 24,
+          "hours_with_precip_value": 3,
+          "precip_in": 0.051,
+          "wet_descriptions": 5
+        }
+      ],
       "gauges": {},
-      "verdict": "no storm evidence in captured sources"
+      "verdict": "measured rain; no gauge reached its event threshold (yet)"
     },
     {
       "date": "2026-12-24",
@@ -1829,6 +1863,35 @@
         "short_forecasts": [
           "Sunny",
           "Mostly Clear"
+        ]
+      },
+      "observed": "no station observations captured for this day",
+      "station_days": [],
+      "gauges": {},
+      "verdict": "no storm evidence in captured sources"
+    },
+    {
+      "date": "2026-12-28",
+      "forecast": {
+        "first_forecast_retrieved_at": "2026-12-23T10:51:21.727601+00:00",
+        "max_rain_chance_pct": 2,
+        "short_forecasts": [
+          "Sunny",
+          "Mostly Clear"
+        ]
+      },
+      "observed": "no station observations captured for this day",
+      "station_days": [],
+      "gauges": {},
+      "verdict": "no storm evidence in captured sources"
+    },
+    {
+      "date": "2026-12-29",
+      "forecast": {
+        "first_forecast_retrieved_at": "2026-12-23T10:51:21.727601+00:00",
+        "max_rain_chance_pct": 6,
+        "short_forecasts": [
+          "Mostly Sunny"
         ]
       },
       "observed": "no station observations captured for this day",

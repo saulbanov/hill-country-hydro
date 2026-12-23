@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-21T17:06:41.874681+00:00",
+  "generated_at": "2026-12-22T23:04:22.989225+00:00",
   "source": "https://data.edwardsaquifer.org",
   "critical_period": {
     "meaning": "Which trigger each 10-day average sits below, read against the transcribed EAA stage table. The EAA declares stages; this is the arithmetic, shown beside what the EAA page states.",
     "ten_day_averages": {
-      "j17_ft_amsl": 641.3,
-      "comal_cfs": 149.0,
+      "j17_ft_amsl": 641.4,
+      "comal_cfs": 150.0,
       "san_marcos_cfs": 84.0,
-      "j27_ft_amsl": 857.6
+      "j27_ft_amsl": 857.7
     },
     "san_antonio_pool": {
-      "implied_stage": "Stage 3",
-      "implied_reduction_pct": 35,
+      "implied_stage": "Stage 2",
+      "implied_reduction_pct": 30,
       "per_indicator": {
         "j17": "Stage 2",
-        "comal": "Stage 3",
+        "comal": "Stage 2",
         "san_marcos": "Stage 1"
       },
       "eaa_states_reduction_pct": 35,
-      "agreement": "agrees"
+      "agreement": "differs: arithmetic says 30%, the EAA page says 35% (stage changes need all indicators to recover, and the EAA declares on its own schedule)"
     },
     "uvalde_pool": {
       "implied_stage": "Stable",
@@ -30,34 +30,34 @@
       "San Antonio Pool (J-17)": {
         "today": 641.9,
         "yesterday": 641.9,
-        "six_month": 646.7,
-        "one_year": 629.4,
-        "ten_day_average": 641.3,
+        "six_month": 647.0,
+        "one_year": 628.5,
+        "ten_day_average": 641.4,
         "historical_monthly_average": 666.7,
         "difference_from_historical": -24.8
       },
       "Uvalde Pool (J-27)": {
-        "today": 857.8,
-        "yesterday": 857.8,
-        "six_month": 838.2,
-        "one_year": 839.0,
-        "ten_day_average": 857.6,
+        "today": 857.9,
+        "yesterday": 857.9,
+        "six_month": 838.3,
+        "one_year": 838.9,
+        "ten_day_average": 857.7,
         "historical_monthly_average": 866.7,
-        "difference_from_historical": -8.9
+        "difference_from_historical": -8.8
       },
       "Comal Springs": {
-        "today": 152.0,
-        "yesterday": 150.0,
-        "six_month": 177.0,
+        "today": 153.0,
+        "yesterday": 151.0,
+        "six_month": 178.0,
         "one_year": 76.0,
-        "ten_day_average": 149.0,
+        "ten_day_average": 150.0,
         "historical_monthly_average": 291.0,
-        "difference_from_historical": -139.0
+        "difference_from_historical": -138.0
       },
       "San Marcos Springs": {
         "today": 84.0,
-        "yesterday": 84.0,
-        "six_month": 101.0,
+        "yesterday": 85.0,
+        "six_month": 103.0,
         "one_year": 82.0,
         "ten_day_average": 84.0,
         "historical_monthly_average": 169.0,
@@ -65,12 +65,12 @@
       }
     },
     "summary_dates": {
-      "today": "Dec 21 2026",
-      "yesterday": "Dec 20 2026",
-      "six_month": "Jun 21 2026",
-      "one_year": "Dec 21 2025"
+      "today": "Dec 22 2026",
+      "yesterday": "Dec 21 2026",
+      "six_month": "Jun 22 2026",
+      "one_year": "Dec 22 2025"
     },
-    "retrieved_at": "2026-12-21T16:58:55.619358+00:00",
+    "retrieved_at": "2026-12-22T22:44:02.057858+00:00",
     "stage_table_provenance": {
       "transcribed_on": "2026-10-01",
       "images": [
@@ -123,8 +123,8 @@
         "date": "2026-12-03",
         "elevation_ft_amsl": 717.13
       },
-      "age_days": 18,
-      "data_health": "stale (18 d)",
+      "age_days": 19,
+      "data_health": "stale (19 d)",
       "change_7d_ft": -0.38,
       "change_30d_ft": 6.63,
       "percentile_13mo": 56.7,
@@ -146,15 +146,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/89",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 636.69
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 636.74
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.29,
+      "change_7d_ft": 0.34,
       "change_30d_ft": -2.22,
-      "percentile_13mo": 63.6,
-      "record_days_on_file": 7435,
+      "percentile_13mo": 64.0,
+      "record_days_on_file": 7436,
       "first_date_on_file": "1992-09-17"
     },
     "CHS303": {
@@ -175,8 +175,8 @@
         "date": "2026-12-15",
         "elevation_ft_amsl": 817.24
       },
-      "age_days": 6,
-      "data_health": "stale (6 d)",
+      "age_days": 7,
+      "data_health": "stale (7 d)",
       "change_7d_ft": -1.11,
       "change_30d_ft": -4.78,
       "percentile_13mo": 63.3,
@@ -218,8 +218,8 @@
         "date": "2026-11-30",
         "elevation_ft_amsl": 647.87
       },
-      "age_days": 21,
-      "data_health": "stale (21 d)",
+      "age_days": 22,
+      "data_health": "stale (22 d)",
       "change_7d_ft": -0.02,
       "change_30d_ft": 0.76,
       "percentile_13mo": 72.8,
@@ -241,15 +241,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/141",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 665.81
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 665.87
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.08,
-      "change_30d_ft": -2.23,
+      "change_7d_ft": 0.14,
+      "change_30d_ft": -2.21,
       "percentile_13mo": 86.7,
-      "record_days_on_file": 14415,
+      "record_days_on_file": 14416,
       "first_date_on_file": "1986-09-08"
     },
     "CCW101": {
@@ -270,8 +270,8 @@
         "date": "2026-12-01",
         "elevation_ft_amsl": 576.67
       },
-      "age_days": 20,
-      "data_health": "stale (20 d)",
+      "age_days": 21,
+      "data_health": "stale (21 d)",
       "change_7d_ft": -0.06,
       "change_30d_ft": 0.1,
       "percentile_13mo": 63.5,
@@ -293,15 +293,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/197",
       "latest": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "elevation_ft_amsl": 581.11
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.04,
-      "change_30d_ft": -0.25,
-      "percentile_13mo": 44.4,
-      "record_days_on_file": 6267,
+      "change_7d_ft": -0.02,
+      "change_30d_ft": -0.26,
+      "percentile_13mo": 44.2,
+      "record_days_on_file": 6268,
       "first_date_on_file": "2009-01-13"
     },
     "EV324": {
@@ -353,15 +353,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/211",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 729.59
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 729.57
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.38,
-      "change_30d_ft": -2.08,
-      "percentile_13mo": 38.3,
-      "record_days_on_file": 2018,
+      "change_7d_ft": -0.28,
+      "change_30d_ft": -2.05,
+      "percentile_13mo": 38.0,
+      "record_days_on_file": 2019,
       "first_date_on_file": "2013-12-12"
     },
     "FRPH905": {
@@ -379,15 +379,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/229",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 729.52
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 729.57
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.38,
-      "change_30d_ft": -0.25,
-      "percentile_13mo": 43.8,
-      "record_days_on_file": 1042,
+      "change_7d_ft": -0.19,
+      "change_30d_ft": -0.49,
+      "percentile_13mo": 44.3,
+      "record_days_on_file": 1043,
       "first_date_on_file": "2024-02-01"
     },
     "FRPW904": {
@@ -405,15 +405,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/230",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 722.53
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 722.75
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.78,
-      "change_30d_ft": -2.09,
+      "change_7d_ft": -0.3,
+      "change_30d_ft": -1.96,
       "percentile_13mo": 39.3,
-      "record_days_on_file": 2110,
+      "record_days_on_file": 2111,
       "first_date_on_file": "2021-03-08"
     },
     "GSSD624": {
@@ -431,15 +431,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/232",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 626.92
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 626.89
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.0,
-      "change_30d_ft": -0.87,
-      "percentile_13mo": 65.2,
-      "record_days_on_file": 2945,
+      "change_7d_ft": 0.01,
+      "change_30d_ft": -0.96,
+      "percentile_13mo": 63.9,
+      "record_days_on_file": 2946,
       "first_date_on_file": "2017-12-31"
     },
     "GSTS619": {
@@ -457,15 +457,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/233",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 626.68
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 626.66
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.06,
-      "change_30d_ft": -0.82,
-      "percentile_13mo": 65.7,
-      "record_days_on_file": 2923,
+      "change_7d_ft": 0.08,
+      "change_30d_ft": -0.89,
+      "percentile_13mo": 65.0,
+      "record_days_on_file": 2924,
       "first_date_on_file": "2018-10-02"
     },
     "GC216": {
@@ -483,15 +483,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/236",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 707.58
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 707.44
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -1.23,
-      "change_30d_ft": -5.18,
-      "percentile_13mo": 39.0,
-      "record_days_on_file": 777,
+      "change_7d_ft": -1.18,
+      "change_30d_ft": -5.21,
+      "percentile_13mo": 38.8,
+      "record_days_on_file": 778,
       "first_date_on_file": "2024-08-16"
     },
     "HEL517": {
@@ -526,15 +526,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/261",
       "latest": {
-        "date": "2026-11-10",
-        "elevation_ft_amsl": 730.93
+        "date": "2026-12-17",
+        "elevation_ft_amsl": 728.58
       },
-      "age_days": 41,
-      "data_health": "stale (41 d)",
+      "age_days": 5,
+      "data_health": "stale (5 d)",
       "change_7d_ft": -0.69,
-      "change_30d_ft": -2.27,
-      "percentile_13mo": 76.1,
-      "record_days_on_file": 2300,
+      "change_30d_ft": -2.31,
+      "percentile_13mo": 65.5,
+      "record_days_on_file": 2337,
       "first_date_on_file": "2019-09-18"
     },
     "HCV103": {
@@ -555,8 +555,8 @@
         "date": "2026-12-07",
         "elevation_ft_amsl": 679.85
       },
-      "age_days": 14,
-      "data_health": "stale (14 d)",
+      "age_days": 15,
+      "data_health": "stale (15 d)",
       "change_7d_ft": 0.6,
       "change_30d_ft": 0.58,
       "percentile_13mo": 88.8,
@@ -578,15 +578,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/267",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 693.02
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 693.06
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.32,
-      "change_30d_ft": -0.64,
-      "percentile_13mo": 62.2,
-      "record_days_on_file": 5923,
+      "change_7d_ft": -0.1,
+      "change_30d_ft": -0.68,
+      "percentile_13mo": 63.9,
+      "record_days_on_file": 5924,
       "first_date_on_file": "2009-11-17"
     },
     "HAS609": {
@@ -604,15 +604,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/268",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 690.34
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 690.37
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.35,
-      "change_30d_ft": -1.32,
-      "percentile_13mo": 58.3,
-      "record_days_on_file": 5693,
+      "change_7d_ft": -0.16,
+      "change_30d_ft": -1.31,
+      "percentile_13mo": 58.7,
+      "record_days_on_file": 5694,
       "first_date_on_file": "2009-08-25"
     },
     "HW402": {
@@ -630,15 +630,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/271",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 722.05
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 722.18
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.21,
-      "change_30d_ft": 2.63,
+      "change_7d_ft": 0.55,
+      "change_30d_ft": 2.5,
       "percentile_13mo": 99.9,
-      "record_days_on_file": 824,
+      "record_days_on_file": 825,
       "first_date_on_file": "2024-09-18"
     },
     "HW701": {
@@ -659,8 +659,8 @@
         "date": "2026-12-01",
         "elevation_ft_amsl": 614.55
       },
-      "age_days": 20,
-      "data_health": "stale (20 d)",
+      "age_days": 21,
+      "data_health": "stale (21 d)",
       "change_7d_ft": 0.07,
       "change_30d_ft": 0.07,
       "percentile_13mo": 66.5,
@@ -682,15 +682,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/273",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 619.84
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 619.95
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.24,
-      "change_30d_ft": -0.08,
-      "percentile_13mo": 78.4,
-      "record_days_on_file": 2580,
+      "change_7d_ft": 0.0,
+      "change_30d_ft": -0.14,
+      "percentile_13mo": 82.1,
+      "record_days_on_file": 2581,
       "first_date_on_file": "2019-11-26"
     },
     "ILAUE415": {
@@ -708,15 +708,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/274",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 620.37
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 620.47
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.23,
-      "change_30d_ft": -0.07,
-      "percentile_13mo": 79.3,
-      "record_days_on_file": 2583,
+      "change_7d_ft": 0.0,
+      "change_30d_ft": -0.13,
+      "percentile_13mo": 82.3,
+      "record_days_on_file": 2584,
       "first_date_on_file": "2019-11-25"
     },
     "IP925": {
@@ -737,8 +737,8 @@
         "date": "2026-12-03",
         "elevation_ft_amsl": 643.09
       },
-      "age_days": 18,
-      "data_health": "stale (18 d)",
+      "age_days": 19,
+      "data_health": "stale (19 d)",
       "change_7d_ft": -0.32,
       "change_30d_ft": 1.39,
       "percentile_13mo": 77.5,
@@ -760,15 +760,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/276",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 641.9
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 641.94
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.3,
-      "change_30d_ft": -2.4,
-      "percentile_13mo": 70.1,
-      "record_days_on_file": 33574,
+      "change_7d_ft": 0.85,
+      "change_30d_ft": -2.57,
+      "percentile_13mo": 70.5,
+      "record_days_on_file": 33575,
       "first_date_on_file": "1932-11-12"
     },
     "J27WL": {
@@ -786,15 +786,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/277",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 857.81
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 857.86
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.33,
-      "change_30d_ft": 1.69,
+      "change_7d_ft": 0.36,
+      "change_30d_ft": 1.66,
       "percentile_13mo": 99.9,
-      "record_days_on_file": 30428,
+      "record_days_on_file": 30429,
       "first_date_on_file": "1940-10-24"
     },
     "JEN801": {
@@ -815,8 +815,8 @@
         "date": "2026-12-01",
         "elevation_ft_amsl": 606.82
       },
-      "age_days": 20,
-      "data_health": "stale (20 d)",
+      "age_days": 21,
+      "data_health": "stale (21 d)",
       "change_7d_ft": -0.39,
       "change_30d_ft": 0.65,
       "percentile_13mo": 72.0,
@@ -841,8 +841,8 @@
         "date": "2026-12-01",
         "elevation_ft_amsl": 522.19
       },
-      "age_days": 20,
-      "data_health": "stale (20 d)",
+      "age_days": 21,
+      "data_health": "stale (21 d)",
       "change_7d_ft": -0.13,
       "change_30d_ft": -12.92,
       "percentile_13mo": 2.4,
@@ -864,15 +864,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/305",
       "latest": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "elevation_ft_amsl": 626.75
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.05,
-      "change_30d_ft": -0.81,
-      "percentile_13mo": 65.0,
-      "record_days_on_file": 4146,
+      "change_7d_ft": 0.07,
+      "change_30d_ft": -0.84,
+      "percentile_13mo": 64.9,
+      "record_days_on_file": 4147,
       "first_date_on_file": "2015-02-10"
     },
     "LW621": {
@@ -910,8 +910,8 @@
         "date": "2026-11-30",
         "elevation_ft_amsl": 624.44
       },
-      "age_days": 21,
-      "data_health": "stale (21 d)",
+      "age_days": 22,
+      "data_health": "stale (22 d)",
       "change_7d_ft": 0.11,
       "change_30d_ft": 0.56,
       "percentile_13mo": 83.8,
@@ -933,15 +933,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/352",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 837.45
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 837.57
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.4,
+      "change_7d_ft": 0.62,
       "change_30d_ft": 1.43,
       "percentile_13mo": 99.9,
-      "record_days_on_file": 1356,
+      "record_days_on_file": 1357,
       "first_date_on_file": "2023-02-13"
     },
     "PC302": {
@@ -962,8 +962,8 @@
         "date": "2026-11-30",
         "elevation_ft_amsl": 622.82
       },
-      "age_days": 21,
-      "data_health": "stale (21 d)",
+      "age_days": 22,
+      "data_health": "stale (22 d)",
       "change_7d_ft": -0.03,
       "change_30d_ft": 0.33,
       "percentile_13mo": 79.4,
@@ -985,15 +985,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/378",
       "latest": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "elevation_ft_amsl": 626.64
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.07,
-      "change_30d_ft": -0.78,
-      "percentile_13mo": 66.8,
-      "record_days_on_file": 2924,
+      "change_7d_ft": 0.17,
+      "change_30d_ft": -0.83,
+      "percentile_13mo": 66.7,
+      "record_days_on_file": 2925,
       "first_date_on_file": "2018-10-22"
     },
     "PATS616": {
@@ -1011,15 +1011,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/379",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 626.03
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 626.07
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.01,
-      "change_30d_ft": -0.8,
-      "percentile_13mo": 67.1,
-      "record_days_on_file": 2869,
+      "change_7d_ft": 0.16,
+      "change_30d_ft": -0.83,
+      "percentile_13mo": 67.3,
+      "record_days_on_file": 2870,
       "first_date_on_file": "2018-10-11"
     },
     "QH102": {
@@ -1037,15 +1037,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/386",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 741.27
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 741.34
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.07,
-      "change_30d_ft": 0.21,
-      "percentile_13mo": 89.4,
-      "record_days_on_file": 2181,
+      "change_7d_ft": 0.07,
+      "change_30d_ft": 0.18,
+      "percentile_13mo": 91.9,
+      "record_days_on_file": 2182,
       "first_date_on_file": "2020-12-31"
     },
     "RAND807": {
@@ -1066,8 +1066,8 @@
         "date": "2026-12-03",
         "elevation_ft_amsl": 641.57
       },
-      "age_days": 18,
-      "data_health": "stale (18 d)",
+      "age_days": 19,
+      "data_health": "stale (19 d)",
       "change_7d_ft": -0.78,
       "change_30d_ft": 1.28,
       "percentile_13mo": 77.4,
@@ -1092,8 +1092,8 @@
         "date": "2026-12-04",
         "elevation_ft_amsl": 682.79
       },
-      "age_days": 17,
-      "data_health": "stale (17 d)",
+      "age_days": 18,
+      "data_health": "stale (18 d)",
       "change_7d_ft": -0.14,
       "change_30d_ft": 0.04,
       "percentile_13mo": 71.6,
@@ -1115,15 +1115,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/399",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 642.94
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 642.99
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.19,
-      "change_30d_ft": -2.87,
-      "percentile_13mo": 68.0,
-      "record_days_on_file": 1413,
+      "change_7d_ft": 0.71,
+      "change_30d_ft": -2.85,
+      "percentile_13mo": 68.2,
+      "record_days_on_file": 1414,
       "first_date_on_file": "2023-02-06"
     },
     "BLR314": {
@@ -1144,8 +1144,8 @@
         "date": "2026-12-07",
         "elevation_ft_amsl": 692.33
       },
-      "age_days": 14,
-      "data_health": "stale (14 d)",
+      "age_days": 15,
+      "data_health": "stale (15 d)",
       "change_7d_ft": -0.46,
       "change_30d_ft": -0.79,
       "percentile_13mo": 49.4,
@@ -1167,15 +1167,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/420",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 753.08
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 753.11
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.19,
-      "change_30d_ft": -0.19,
-      "percentile_13mo": 61.9,
-      "record_days_on_file": 2202,
+      "change_7d_ft": 0.03,
+      "change_30d_ft": -0.22,
+      "percentile_13mo": 64.6,
+      "record_days_on_file": 2203,
       "first_date_on_file": "2009-03-19"
     },
     "SAAT510": {
@@ -1196,8 +1196,8 @@
         "date": "2026-11-12",
         "elevation_ft_amsl": 677.06
       },
-      "age_days": 39,
-      "data_health": "stale (39 d)",
+      "age_days": 40,
+      "data_health": "stale (40 d)",
       "change_7d_ft": 1.47,
       "change_30d_ft": 3.79,
       "percentile_13mo": 97.6,
@@ -1219,15 +1219,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/438",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 890.43
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 890.95
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.23,
-      "change_30d_ft": 0.94,
-      "percentile_13mo": 97.9,
-      "record_days_on_file": 2509,
+      "change_7d_ft": 0.31,
+      "change_30d_ft": 1.36,
+      "percentile_13mo": 99.9,
+      "record_days_on_file": 2510,
       "first_date_on_file": "2020-01-01"
     },
     "SPC518": {
@@ -1248,8 +1248,8 @@
         "date": "2026-12-07",
         "elevation_ft_amsl": 688.8
       },
-      "age_days": 14,
-      "data_health": "stale (14 d)",
+      "age_days": 15,
+      "data_health": "stale (15 d)",
       "change_7d_ft": -0.25,
       "change_30d_ft": 0.14,
       "percentile_13mo": 89.5,
@@ -1274,8 +1274,8 @@
         "date": "2026-12-10",
         "elevation_ft_amsl": 739.62
       },
-      "age_days": 11,
-      "data_health": "stale (11 d)",
+      "age_days": 12,
+      "data_health": "stale (12 d)",
       "change_7d_ft": -0.74,
       "change_30d_ft": -0.83,
       "percentile_13mo": 65.9,
@@ -1334,8 +1334,8 @@
         "date": "2026-12-01",
         "elevation_ft_amsl": 582.19
       },
-      "age_days": 20,
-      "data_health": "stale (20 d)",
+      "age_days": 21,
+      "data_health": "stale (21 d)",
       "change_7d_ft": -0.07,
       "change_30d_ft": 0.09,
       "percentile_13mo": 64.5,
@@ -1357,15 +1357,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/448",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 757.83
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 757.87
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.24,
-      "change_30d_ft": -0.81,
-      "percentile_13mo": 66.0,
-      "record_days_on_file": 2410,
+      "change_7d_ft": -0.01,
+      "change_30d_ft": -0.83,
+      "percentile_13mo": 66.9,
+      "record_days_on_file": 2411,
       "first_date_on_file": "2020-01-01"
     },
     "TRIO402": {
@@ -1383,15 +1383,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/452",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 716.06
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 716.15
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.29,
-      "change_30d_ft": 3.52,
+      "change_7d_ft": 0.39,
+      "change_30d_ft": 3.32,
       "percentile_13mo": null,
-      "record_days_on_file": 1704,
+      "record_days_on_file": 1705,
       "first_date_on_file": "2020-01-01"
     },
     "VW113": {
@@ -1409,15 +1409,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/473",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 763.94
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 763.79
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -1.14,
-      "change_30d_ft": -4.48,
-      "percentile_13mo": 60.0,
-      "record_days_on_file": 6310,
+      "change_7d_ft": -1.09,
+      "change_30d_ft": -4.59,
+      "percentile_13mo": 59.7,
+      "record_days_on_file": 6311,
       "first_date_on_file": "2003-06-12"
     },
     "VJB407": {
@@ -1435,15 +1435,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/474",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 726.68
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 726.78
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.26,
-      "change_30d_ft": -0.13,
-      "percentile_13mo": 95.1,
-      "record_days_on_file": 2837,
+      "change_7d_ft": 0.01,
+      "change_30d_ft": -0.19,
+      "percentile_13mo": 97.1,
+      "record_days_on_file": 2838,
       "first_date_on_file": "2019-01-01"
     },
     "WAL920": {
@@ -1461,15 +1461,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/485",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 646.72
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 646.74
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.79,
-      "change_30d_ft": -3.68,
-      "percentile_13mo": 53.1,
-      "record_days_on_file": 1082,
+      "change_7d_ft": -0.61,
+      "change_30d_ft": -3.74,
+      "percentile_13mo": 53.3,
+      "record_days_on_file": 1083,
       "first_date_on_file": "2023-11-16"
     },
     "LHS515": {
@@ -1490,8 +1490,8 @@
         "date": "2026-12-10",
         "elevation_ft_amsl": 695.15
       },
-      "age_days": 11,
-      "data_health": "stale (11 d)",
+      "age_days": 12,
+      "data_health": "stale (12 d)",
       "change_7d_ft": -0.36,
       "change_30d_ft": -0.27,
       "percentile_13mo": 64.0,
@@ -1513,15 +1513,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/496",
       "latest": {
-        "date": "2026-11-17",
-        "elevation_ft_amsl": 819.85
+        "date": "2026-12-16",
+        "elevation_ft_amsl": 820.87
       },
-      "age_days": 34,
-      "data_health": "stale (34 d)",
-      "change_7d_ft": 1.56,
-      "change_30d_ft": 4.5,
-      "percentile_13mo": 99.9,
-      "record_days_on_file": 4840,
+      "age_days": 6,
+      "data_health": "stale (6 d)",
+      "change_7d_ft": 0.19,
+      "change_30d_ft": 1.11,
+      "percentile_13mo": 99.4,
+      "record_days_on_file": 4869,
       "first_date_on_file": "2013-06-18"
     },
     "BDT614": {
@@ -1539,15 +1539,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/497",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 649.27
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 649.25
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.82,
-      "change_30d_ft": -10.11,
+      "change_7d_ft": -0.34,
+      "change_30d_ft": -9.52,
       "percentile_13mo": null,
-      "record_days_on_file": 2029,
+      "record_days_on_file": 2030,
       "first_date_on_file": "2016-12-07"
     },
     "BDE608": {
@@ -1565,15 +1565,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/498",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 670.35
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 670.38
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.36,
-      "change_30d_ft": -1.08,
+      "change_7d_ft": -0.13,
+      "change_30d_ft": -1.12,
       "percentile_13mo": null,
-      "record_days_on_file": 697,
+      "record_days_on_file": 698,
       "first_date_on_file": "2021-05-03"
     },
     "LUMB902": {
@@ -1591,15 +1591,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1004",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 685.62
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 685.68
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.37,
-      "change_30d_ft": -0.61,
-      "percentile_13mo": 63.8,
-      "record_days_on_file": 1727,
+      "change_7d_ft": -0.17,
+      "change_30d_ft": -0.68,
+      "percentile_13mo": 64.1,
+      "record_days_on_file": 1728,
       "first_date_on_file": "2022-03-30"
     },
     "CCIB912": {
@@ -1617,15 +1617,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1008",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 637.58
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 637.63
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.14,
-      "change_30d_ft": -1.58,
-      "percentile_13mo": 67.8,
-      "record_days_on_file": 1386,
+      "change_7d_ft": 0.2,
+      "change_30d_ft": -1.72,
+      "percentile_13mo": 68.4,
+      "record_days_on_file": 1387,
       "first_date_on_file": "2023-03-06"
     },
     "EOC906": {
@@ -1643,15 +1643,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1009",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 710.68
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 710.73
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.69,
+      "change_7d_ft": -0.45,
       "change_30d_ft": -2.97,
-      "percentile_13mo": 38.6,
-      "record_days_on_file": 1448,
+      "percentile_13mo": 38.8,
+      "record_days_on_file": 1449,
       "first_date_on_file": "2022-12-14"
     },
     "FRPB907": {
@@ -1669,15 +1669,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1038",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 728.38
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 728.46
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.41,
-      "change_30d_ft": -0.45,
-      "percentile_13mo": 39.1,
-      "record_days_on_file": 1186,
+      "change_7d_ft": -0.2,
+      "change_30d_ft": -0.66,
+      "percentile_13mo": 39.9,
+      "record_days_on_file": 1187,
       "first_date_on_file": "2023-08-28"
     },
     "HFB315": {
@@ -1712,15 +1712,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1044",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 654.42
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 654.54
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": 0.31,
-      "change_30d_ft": -2.73,
-      "percentile_13mo": 79.2,
-      "record_days_on_file": 1069,
+      "change_7d_ft": 0.56,
+      "change_30d_ft": -2.74,
+      "percentile_13mo": 79.4,
+      "record_days_on_file": 1070,
       "first_date_on_file": "2024-01-17"
     },
     "DISW707": {
@@ -1738,15 +1738,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1076",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 953.82
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 954.4
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.57,
-      "change_30d_ft": 0.09,
-      "percentile_13mo": 68.2,
-      "record_days_on_file": 302,
+      "change_7d_ft": 0.44,
+      "change_30d_ft": 0.07,
+      "percentile_13mo": 92.4,
+      "record_days_on_file": 303,
       "first_date_on_file": "2026-02-21"
     },
     "BOME711": {
@@ -1764,15 +1764,15 @@
       "meaning": "EAA well; higher elevation means a higher water table. Context for Edwards springs; not a swim verdict.",
       "source": "https://data.edwardsaquifer.org/GroundWater/Details/1078",
       "latest": {
-        "date": "2026-12-20",
-        "elevation_ft_amsl": 878.87
+        "date": "2026-12-21",
+        "elevation_ft_amsl": 878.96
       },
       "age_days": 1,
       "data_health": "fresh",
-      "change_7d_ft": -0.17,
-      "change_30d_ft": 0.04,
+      "change_7d_ft": 0.09,
+      "change_30d_ft": -0.01,
       "percentile_13mo": null,
-      "record_days_on_file": 90,
+      "record_days_on_file": 91,
       "first_date_on_file": "2026-09-22"
     },
     "LOCK404": {
@@ -1793,8 +1793,8 @@
         "date": "2026-12-10",
         "elevation_ft_amsl": 721.81
       },
-      "age_days": 11,
-      "data_health": "stale (11 d)",
+      "age_days": 12,
+      "data_health": "stale (12 d)",
       "change_7d_ft": -1.31,
       "change_30d_ft": -13.75,
       "percentile_13mo": null,
