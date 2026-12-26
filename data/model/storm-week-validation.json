@@ -13,7 +13,7 @@
     "Daily means lag by a day; the gauge column fills in after the next weekly history refresh or a current-window collection.",
     "A wet hourly description (rain, showers, thunder) is counted separately from measured inches."
   ],
-  "generated_at": "2026-12-25T17:14:07.245921+00:00",
+  "generated_at": "2026-12-26T20:39:07.594688+00:00",
   "days": [
     {
       "date": "2026-09-20",
@@ -1857,7 +1857,7 @@
         {
           "date": "2026-12-25",
           "station": "KATT",
-          "hours_reported": 9,
+          "hours_reported": 21,
           "hours_with_precip_value": 0,
           "precip_in": 0.0,
           "wet_descriptions": 0
@@ -1865,7 +1865,7 @@
         {
           "date": "2026-12-25",
           "station": "KAUS",
-          "hours_reported": 22,
+          "hours_reported": 71,
           "hours_with_precip_value": 0,
           "precip_in": 0.0,
           "wet_descriptions": 0
@@ -1884,8 +1884,25 @@
           "Clear"
         ]
       },
-      "observed": "no station observations captured for this day",
-      "station_days": [],
+      "observed": "no precipitation value or wet description in the captured hours (absence of a value is not zero)",
+      "station_days": [
+        {
+          "date": "2026-12-26",
+          "station": "KATT",
+          "hours_reported": 13,
+          "hours_with_precip_value": 0,
+          "precip_in": 0.0,
+          "wet_descriptions": 0
+        },
+        {
+          "date": "2026-12-26",
+          "station": "KAUS",
+          "hours_reported": 60,
+          "hours_with_precip_value": 0,
+          "precip_in": 0.0,
+          "wet_descriptions": 0
+        }
+      ],
       "gauges": {},
       "verdict": "no storm evidence in captured sources"
     },
@@ -1955,6 +1972,21 @@
         "max_rain_chance_pct": 4,
         "short_forecasts": [
           "Mostly Sunny",
+          "Partly Cloudy"
+        ]
+      },
+      "observed": "no station observations captured for this day",
+      "station_days": [],
+      "gauges": {},
+      "verdict": "no storm evidence in captured sources"
+    },
+    {
+      "date": "2027-01-01",
+      "forecast": {
+        "first_forecast_retrieved_at": "2026-12-26T20:39:06.420050+00:00",
+        "max_rain_chance_pct": 7,
+        "short_forecasts": [
+          "Mostly Cloudy",
           "Partly Cloudy"
         ]
       },
